@@ -42,25 +42,16 @@ Each skill copies its template (bundled in the skill, or the project's own if `A
 
 ## Install
 
-The repository is private; access is by GitHub collaborator.
-
-1. **One-time, on each machine:** sign in to a GitHub account that has access, and let git use it:
-   ```bash
-   gh auth login
-   ```
-   ```bash
-   gh auth setup-git
-   ```
-2. **In Claude Code:**
+1. **In Claude Code:**
    ```
    /plugin marketplace add MattStaff0/se-lifecycle-skills
    /plugin install sdd@spec-driven-dev
    ```
-3. **Use it:** in any repository, ask "where are we in the lifecycle?", or call a skill by name (`/sdd:design`).
+2. **Use it:** in any repository, ask "where are we in the lifecycle?", or call a skill by name (`/sdd:design`).
 
 **Updates:** `/plugin marketplace update spec-driven-dev`, or turn on auto-update for the marketplace under **Marketplaces** in `/plugin`.
 
-**Companion UI skills:** the marketplace also lists `ui` (design foundations, screens, forms, copy, and UI reviews), which lives in a separate private repository: `/plugin install ui@spec-driven-dev` (needs access to that repository). It fills the design-of-record's User interface section and the review checklist's UI pass.
+**Companion UI skills:** the marketplace also lists `ui` (design foundations, screens, forms, copy, and UI reviews), which lives in a separate private repository, so it is not available to install from here. It fills the design-of-record's User interface section and the review checklist's UI pass.
 
 ## Course profile
 
